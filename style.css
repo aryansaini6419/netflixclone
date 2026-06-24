@@ -1,0 +1,238 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assists/img/background.jpg);
+    background-position: center center;
+    background-size: max(1900px, 99vw);
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: inherit;
+}
+
+.main .box {
+    height: 120vh;
+    width: 100%;
+    opacity: 0.60;
+    background-color: black;
+    position: absolute;
+    top: 0%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 73vw;
+    margin: auto;
+    justify-content: space-between;
+    height: 110px;
+}
+
+nav img {
+    color: red;
+    width: 170px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.trans{
+
+    padding: 7px 23px;
+    background-color: transparent;
+    color: white;
+    border: 0.1px solid white;
+    z-index: 10;
+    border-radius: 6px;
+    left: -75px;
+    align-items: center;
+}
+
+.red{
+    background-color: red;
+    padding: 0 7px;
+    font-weight: bold;
+    left: -68px;
+    color: white;
+    align-items: center;
+     border-color: transparent;
+     
+
+
+}
+
+.text {
+    font-family: "martel sans";
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: calc(100% - 82px);
+    flex-direction: column;
+    position: relative;
+    padding: 0, 23px;
+}
+
+.text> :first-child {
+    font-size: 34px;
+    margin: 12px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.text> :nth-child(2) {
+    font-size: 23px;
+    text-align: center;
+}
+
+.text>:nth-child(3) {
+    font-size: 20px;
+    text-align: center;
+}
+
+.text input{
+    padding: 19px 67px;
+    margin: 17px;
+    width: 200px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    font-weight: 600;
+}
+
+.text button {
+    background-color: red;
+    color: white;
+    padding: 19px 34px;
+    text-align: center;
+    font-weight: 800;
+
+ 
+
+}
+.thirdimg{
+position: relative;
+padding: 23px;
+}
+
+.thirdimg img {
+width: 38vw;
+position: relative;
+z-index: 10;
+}
+
+.thirdimg video {
+position: absolute;
+top: -250px;
+height: 800px; 
+right: 120px;
+width: 300px;
+}
+
+
+.saperation {
+    height: 6px;
+    background-color: grey;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+}
+
+.secimg {
+    position: relative;
+    padding: 23px;
+}
+
+.secimg img {
+    width: 38vw;
+    position: relative;
+    z-index: 10;
+}
+
+.secimg video {
+    position: absolute;
+    top: -21px;
+    height: 442px;
+    right: 60px;
+    width: 404px;
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+}
+
+.first>div :nth-child(1) {
+    font-size: 40px;
+    display: flex;
+    margin: 9px;
+    font-weight: 900;
+    position: relative;
+    z-index: 12;
+}
+
+.first>div :nth-child(2) {
+    font-size: 23px;
+
+}
+
+.freq h1{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 67px;
+    font-weight: bolder;
+    padding: 56px;
+}
+
+
+
+.freq :hover{
+    background-color: black;
+}
+.freqbox{ 
+    display: flex;
+    background-color: gray;
+    padding: 25px;
+    max-width: 45vw;
+    margin: 25px auto;
+    transition: all 1s ease-out;
+    color: white;
+    font-size: 25px;
+  
+}
+
+.freq h2{
+    padding: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    color: white;
+}
+
+
+
+
+
+
+
